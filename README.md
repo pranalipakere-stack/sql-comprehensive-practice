@@ -22,6 +22,7 @@ This repository contains my daily SQL practice using MySQL. It includes basic to
 
 - `day_01.sql` – First 10 comprehensive SQL practice questions.
 - `day_02.sql` – 10 comprehensive SQL practice questions.
+- - `day_03.sql` – 10 comprehensive SQL practice questions.
 ## Purpose
 
 To strengthen my SQL knowledge through consistent hands-on practice and improve my ability to solve real-world data analysis problems.
